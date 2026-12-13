@@ -1,6 +1,6 @@
 # Casa Virtual
 
-[Abrir projeto na Netlify](https://tubular-rabanadas-3cbf6f.netlify.app/)
+[Abrir projeto na Netlify](https://casa-em-chamas.netlify.app/)
 
 Miniaventura do Programa Trilhas criada só com HTML. O jogador começa na rua, escolhe por onde entrar e percorre os cômodos seguindo links. A missão termina quando encontra a chave no segundo quarto.
 
